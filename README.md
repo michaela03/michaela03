@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mihaela</h1>
-<h3 align="center">Second year Software Engineering student. </h3>
+<h3 align="center">Final year Software Engineering student. </h3>
 
 
 # 💫 About Me:
